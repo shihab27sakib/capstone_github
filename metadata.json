@@ -1,0 +1,6 @@
+{
+  "name": "Blockchain-Based Secure Document Verification System Using QR Code Technology",
+  "description": "Tamper-proof academic credential issuance, SHA-256 document fingerprinting, QR verification, and Solidity smart contract validation platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+backend/data/
+backend/uploads/
+blockchain/cache/
+blockchain/artifacts/
+backend/.test-backup/
+*.log
+.DS_Store
+coverage/
